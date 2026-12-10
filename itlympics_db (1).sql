@@ -155,7 +155,7 @@ CREATE TABLE `users` (
   `password` varchar(255) NOT NULL,
   `year_level` tinyint(4) DEFAULT NULL,
   `section` varchar(50) DEFAULT NULL,
-  `role` enum('Student','Student Council') NOT NULL DEFAULT 'Student',
+  `role` enum('Student','Student Council','Admin') NOT NULL DEFAULT 'Student',
   `account_status` enum('Active','Inactive') NOT NULL DEFAULT 'Active',
   `created_at` datetime NOT NULL DEFAULT current_timestamp(),
   `updated_at` datetime NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
